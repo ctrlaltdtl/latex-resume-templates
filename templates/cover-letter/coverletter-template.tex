@@ -1,0 +1,80 @@
+%-------------------------
+% Cover Letter in Latex
+%
+% Matches engineer-clean resume heading styling.
+% Based on preamble and custom-commands from shared/
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\input{../shared/preamble}
+
+\begin{document}
+\input{../shared/custom-commands}
+
+%----------HEADING----------%
+% Keep this identical to your resume heading for a consistent look
+\begin{center}
+    \textbf{\Huge \scshape Your Name} \\ \vspace{1pt}
+    \small 555-867-5309 $|$
+    \href{mailto:your.email@example.com}{your.email@example.com} $|$
+    \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile}
+    % Optional: $|$ Security Clearance: TS/SCI
+\end{center}
+
+\vspace{0.5em}
+
+%----------DATE & RECIPIENT----------%
+\today
+
+\vspace{1em}
+
+Hiring Team \\
+Company Name \\
+City, ST
+
+\vspace{1em}
+
+%----------SALUTATION----------%
+Dear [Company] Hiring Team,
+
+\vspace{0.5em}
+
+%----------OPENING PARAGRAPH----------%
+% Why this company, why this role — connect your background to their mission
+I am writing to express my strong interest in the [Job Title] position at [Company]. With [X] years of experience in [relevant domain], I have spent my career [doing the core thing this role requires]. [Company]'s mission to [company mission/goal] represents exactly the kind of challenge I want to work on next.
+
+\vspace{0.5em}
+
+%----------BODY PARAGRAPH 1----------%
+% Lead with your strongest, most relevant credential
+Throughout my work at [Previous Employer], I [specific accomplishment with scope and impact]. This directly prepared me for [aspect of the role] because [connection to the job's requirements]. [One more supporting detail or example that reinforces this point.]
+
+\vspace{0.5em}
+
+%----------BODY PARAGRAPH 2----------%
+% Second major qualification — different dimension than paragraph 1
+In addition to [topic of paragraph 1], I bring experience in [second relevant area]. At [Employer or context], I [specific example]. This experience taught me [key insight or capability] that I would bring directly to [aspect of the role or team].
+
+\vspace{0.5em}
+
+%----------BODY PARAGRAPH 3----------%
+% Optional: address a potential gap, add a third credential, or go deeper on culture/mission fit
+[Company]'s approach to [specific initiative, product, or value] resonates with how I think about [related topic]. [One concrete example of alignment — a project, publication, perspective, or past decision that shows genuine fit rather than generic enthusiasm.]
+
+\vspace{0.5em}
+
+%----------CLOSING PARAGRAPH----------%
+% Forward-looking, brief ask
+I would welcome the opportunity to discuss how my background aligns with this role. Thank you for your time and consideration.
+
+\vspace{1em}
+
+%----------CLOSING----------%
+Sincerely,
+
+\vspace{2.5em}
+
+Your Name
+
+\end{document}

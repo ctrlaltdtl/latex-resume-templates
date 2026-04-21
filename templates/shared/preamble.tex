@@ -1,0 +1,51 @@
+% Shared preamble for engineer-clean and tpm-google templates
+% Package loads, ATS setup, font config, page style, margins, section formatting
+
+\usepackage{amssymb} % Mathematical symbols
+\usepackage[empty]{fullpage}
+\usepackage{titlesec} % Customize the formatting of section titles, chapters, sections, and subsections
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim} % Display text as it is typed
+\usepackage{enumitem} % Customize the layout of lists
+\usepackage[hidelinks]{hyperref} % Cross references and URLs (also hides active links with boxes)
+\usepackage{fancyhdr} % Customize Headers & Footers
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+\input{glyphtounicode}
+
+\newenvironment{AboutMe}
+{\ignorespaces}
+
+% Standard font
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+
+% Enable fancyhdr package
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+% Justification
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]

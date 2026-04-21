@@ -1,0 +1,51 @@
+%-------------------------
+% Resume in Latex
+%
+% Original Author : Audric Serador
+% URL: https://www.overleaf.com/latex/templates/swe-resume-template/bznbzdprjfyy
+% Original License : Creative Commons CC BY 4.0
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\input{../shared/preamble}
+
+%-------------------------%
+% Custom commands
+\begin{document}
+\input{../shared/custom-commands}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\input{src/heading}
+
+\begin{AboutMe}
+Results-driven software engineer with 6+ years of experience building scalable distributed systems and leading cross-functional engineering teams. Deep expertise in cloud-native architectures, developer tooling, and translating ambiguous product goals into reliable, maintainable software. Focused on engineering quality, operational excellence, and team growth.
+\end{AboutMe}
+
+%-----------SKILLS-----------%
+\input{src/skills}
+
+%-----------EXPERIENCE-----------%
+\input{src/experience}
+
+%-----------PROJECTS-----------%
+\input{src/projects}
+
+%-----------EDUCATION-----------%
+\input{src/education}
+
+%-----------Certifications-----------%
+\input{src/certifications}
+
+%-----------Languages-----------%
+\input{src/languages}
+
+%-----------PUBLICATIONS-----------%
+% Remove or comment out this section if not applicable
+\input{src/publications}
+
+%-------------------------------------------%
+\end{document}
