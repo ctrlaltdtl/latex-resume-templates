@@ -31,8 +31,8 @@ pdflatex coverletter-template.tex
 1. Clone the repo:
 
    ```bash
-   git clone https://github.com/yourusername/latex-resumes.git
-   cd latex-resumes
+   git clone https://github.com/ctrlaltdtl/latex-resume-templates.git
+   cd latex-resume-templates
    ```
 
 2. Edit the section files with your own content:
